@@ -509,7 +509,7 @@
             "open_issues": 462,
             "owner": "gatsbyjs",
             "repo": "gatsby",
-            "stars": 55923,
+            "stars": 55921,
             "topics": [
               "blog",
               "compiler",
@@ -538,7 +538,7 @@
             "open_issues": 28,
             "owner": "get-alex",
             "repo": "alex",
-            "stars": 5111,
+            "stars": 5110,
             "topics": [
               "alex",
               "hacktoberfest2018",
@@ -585,7 +585,7 @@
             "open_issues": 1,
             "owner": "mapbox",
             "repo": "retext-mapbox-standard",
-            "stars": 137,
+            "stars": 138,
             "topics": [
               "docs-tests"
             ]
@@ -635,7 +635,7 @@
             "open_issues": 11,
             "owner": "github",
             "repo": "opensource.guide",
-            "stars": 15822,
+            "stars": 15823,
             "topics": [
               "best-practices",
               "documentation",
@@ -884,7 +884,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T19:23:15.764Z",
+    "last_updated": "2026-11-29T19:44:47.449Z",
     "original_repository_info": {
       "archived": false,
       "description": "Curated list of awesome retext resources",
