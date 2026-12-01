@@ -505,11 +505,11 @@
             "id": 36040894,
             "language": "JavaScript",
             "license": "MIT",
-            "last_commit": "2026-11-25T22:20:05Z",
-            "open_issues": 462,
+            "last_commit": "2026-11-30T17:53:16Z",
+            "open_issues": 461,
             "owner": "gatsbyjs",
             "repo": "gatsby",
-            "stars": 55921,
+            "stars": 55916,
             "topics": [
               "blog",
               "compiler",
@@ -538,7 +538,7 @@
             "open_issues": 28,
             "owner": "get-alex",
             "repo": "alex",
-            "stars": 5110,
+            "stars": 5111,
             "topics": [
               "alex",
               "hacktoberfest2018",
@@ -635,7 +635,7 @@
             "open_issues": 11,
             "owner": "github",
             "repo": "opensource.guide",
-            "stars": 15823,
+            "stars": 15826,
             "topics": [
               "best-practices",
               "documentation",
@@ -884,7 +884,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T19:44:47.449Z",
+    "last_updated": "2026-12-01T00:43:47.918Z",
     "original_repository_info": {
       "archived": false,
       "description": "Curated list of awesome retext resources",
